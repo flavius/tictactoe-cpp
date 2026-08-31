@@ -1,3 +1,5 @@
+
+
 This is a learning project for people who know some C++, who are willing to
 learn how to do test-driven development/design (TDD) properly, and who are
 willing to do some research by themselves too.
@@ -33,6 +35,7 @@ the following concepts and tools:
 * agile development, iterative development
 * git
 * cmake
+* Boost.Test
 
 You should be able to work on the command line. Microsoft operating systems
 have one too, you should be able to use it, it's very powerful, once you master
